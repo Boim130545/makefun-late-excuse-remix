@@ -1,7 +1,7 @@
 import os
 
 def main():
-    excuse = "My neighbor Gary trapped me in the driveway for 40 minutes to debate the copyright infringement of my lawnmower."
+    excuse = "So sorry I'm late—Gary trapped me in the driveway for forty minutes over my lawnmower's copyright violation."
     os.makedirs("output", exist_ok=True)
     with open("output/entry.txt", "w", encoding="utf-8") as f:
         f.write(excuse + "\n")
